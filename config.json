@@ -1,0 +1,10 @@
+{
+  "name": "Luzern Archiv MCP",
+  "endpoint_path": "/mcp",
+  "health_path": "/health",
+  "base_url": "https://dls.staatsarchiv.lu.ch",
+  "record_path": "/records/{id}",
+  "export_path": "/api/records/{id}/export/",
+  "transport": "Streamable HTTP",
+  "read_only": true
+}
